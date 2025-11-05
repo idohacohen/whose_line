@@ -4,7 +4,7 @@ import os
 
 def avg_diff(lst1: List[int], lst2: List[int]) -> float:
     """calculate the average difference between corresponding elements of two lists"""
-    return sum([abs(i - j) for i,j in zip(lst1, lst2)]) / len(lst1)
+    return sum([abs(i - j) for i, j in zip(lst1, lst2)]) / len(lst1)
 
 
 def no_space(str_lst: List[str]) -> List[str]:
@@ -33,7 +33,7 @@ def grep(folder: str, pattern: str) -> List[str]:
 
 
 if __name__ == '__main__':
-    print(avg_diff([1,2,1,2],[2,1,2,1]))
+    print(avg_diff([1, 2, 1, 2], [2, 1, 2, 1]))
     print(no_space(["   string", "string    ", "\t\tstring\t", "\t"]))
     print(remove_line_whitespace("""
                                 line
